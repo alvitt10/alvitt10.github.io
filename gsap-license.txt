@@ -1,0 +1,1 @@
+GSAP copyright GreenSock. Standard license https://gsap.com/standard-license/

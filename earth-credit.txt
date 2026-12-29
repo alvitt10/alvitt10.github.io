@@ -1,0 +1,1 @@
+Earth at Night — Black Marble 2016. NASA Earth Observatory, using Suomi NPP VIIRS data. Source and credits at https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/ . Adapted for the globe with a custom shader.
